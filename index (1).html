@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr" data-pal="violet">
+<head>
+<meta charset="utf-8">
+<title>Chayma Mzoughi – Portfolio</title>
+<meta name="claude:search" content="Portfolio élégant d’une étudiante en Licence en Informatique de Gestion à l’ESSECT (Tunisie). Palette violette, titres en serif, en-tête avec cadre en arche, projets numérotés (InfoBot, Gestion-Tâches-C, InfoClub, KIRDO), liens LinkedIn et GitHub visibles. Mode sombre automatique.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f2fd;--paper:#fdfbff;--green:#4a2c85;--green2:#6340a8;--ink:#261a3d;--muted:#675c85;--terra:#8f3fd6;--sage:#e8dcfa;--sand:#f3e6fb;--line:rgba(74,44,133,.18);--on-green:#f7f2fd;--hi:#e2c4ff;--btn-text:#fff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a19;--paper:#152524;--green:#0a2a28;--green2:#123a37;--ink:#eee6d8;--muted:#a3b3b0;--terra:#ef8660;--sage:#1c3a36;--sand:#2a3328;--line:rgba(238,230,216,.16);--btn-text:#1a0d08}}
+:root[data-theme="dark"]{--bg:#0e1a19;--paper:#152524;--green:#0a2a28;--green2:#123a37;--ink:#eee6d8;--muted:#a3b3b0;--terra:#ef8660;--sage:#1c3a36;--sand:#2a3328;--line:rgba(238,230,216,.16)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.7}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+header{background:var(--green);color:var(--on-green);position:relative;overflow:hidden}
+header::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--green2);right:-120px;top:-140px}
+nav{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:26px 0}
+nav b{font-family:Georgia,serif;font-size:1.2rem;font-style:italic}
+nav div{display:flex;gap:4px 24px;flex-wrap:wrap}
+nav a{color:var(--on-green);opacity:.85;text-decoration:none;font-size:.92rem}
+nav a:hover{opacity:1;color:var(--hi)}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:end;padding:50px 0 0}
+.eyebrow{color:var(--hi);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:600;margin:0 0 18px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0 0 20px;font-size:clamp(2.6rem,7.5vw,5rem);line-height:1.02;letter-spacing:-.02em}
+h1 i{color:var(--hi)}
+.lead{max-width:540px;opacity:.9;font-size:1.06rem;margin:0 0 30px}
+.btn{display:inline-block;background:var(--terra);color:var(--btn-text);text-decoration:none;font-weight:600;padding:12px 26px;border-radius:999px;font-size:.95rem}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:transparent;color:var(--on-green);border:1px solid rgba(246,239,228,.5);margin-left:10px}
+.arch{justify-self:end;width:min(100%,280px);aspect-ratio:3/4;border-radius:999px 999px 0 0;background:linear-gradient(180deg,var(--terra),color-mix(in srgb,var(--terra) 50%,var(--hi)));display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:4.4rem;color:#fff;border:8px solid var(--green2);border-radius:999px 999px 28px 28px}
+.facts{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,1fr);background:var(--paper);border:1px solid var(--line);border-radius:18px;margin:44px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.facts div{padding:18px 20px;text-align:center}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-family:Georgia,serif;font-size:1.9rem;color:var(--terra);line-height:1.1}
+.facts span{font-size:.84rem;color:var(--ink);opacity:.75}
+.hwrap{padding-bottom:44px}
+main{padding-top:80px}
+section{margin-bottom:76px}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.sh span{font-family:Georgia,serif;font-style:italic;color:var(--terra);font-size:1.2rem}
+h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(1.9rem,4.5vw,2.6rem);margin:0}
+.about{font-size:1.15rem;max-width:760px;color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.col{border-top:3px solid var(--terra);padding-top:14px}
+.col small{color:var(--terra);font-weight:700;letter-spacing:.06em}
+.col h3{margin:4px 0;font-family:Georgia,serif;font-weight:400;font-size:1.25rem;line-height:1.3}
+.col p{margin:0;color:var(--muted)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.sk div{background:var(--sage);border-radius:18px;padding:20px}
+.sk div:nth-child(even){background:var(--sand)}
+.sk h4{margin:0 0 10px;font-family:Georgia,serif;font-weight:400;font-size:1.15rem}
+.tg{display:inline-block;background:var(--paper);border-radius:999px;padding:3px 13px;margin:3px 4px 3px 0;font-size:.85rem;font-weight:600}
+.pjs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.pj{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px 26px 24px;overflow:hidden}
+.pj:nth-child(2){background:var(--sage)}.pj:nth-child(3){background:var(--sand)}
+.pj .n{position:absolute;right:20px;top:2px;font-family:Georgia,serif;font-size:4.6rem;color:var(--terra);opacity:.22;line-height:1}
+.pj .t{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);font-weight:700;margin-bottom:6px}
+.pj h3{margin:0 0 8px;font-family:Georgia,serif;font-weight:400;font-size:1.45rem;line-height:1.2;max-width:85%}
+.pj p{margin:6px 0;color:var(--muted);font-size:.95rem}
+.pj p b{color:var(--ink)}
+.pj a{color:var(--terra);font-weight:700;text-decoration:none}
+.pj a:hover{text-decoration:underline}
+.soon{font-family:"Segoe UI",sans-serif;font-size:.7rem;background:var(--paper);border-radius:999px;padding:2px 10px;vertical-align:middle;margin-left:6px}
+.interests span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 18px;margin:0 8px 10px 0;font-weight:600;background:var(--paper)}
+footer{background:var(--green);color:var(--on-green);padding:64px 0 26px}
+footer h2{color:var(--on-green)}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:6px}
+.ct a,.ct div{display:block;text-decoration:none;color:var(--on-green);border:1px solid rgba(246,239,228,.28);border-radius:16px;padding:16px 20px}
+.ct a:hover{background:var(--terra);border-color:var(--terra);color:#fff}
+.ct small{display:block;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:2px}
+.ct b{font-weight:600;word-break:break-all}
+.copy{text-align:center;opacity:.65;font-size:.84rem;margin-top:44px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}.arch{justify-self:start;width:170px;font-size:3rem}.pjs{grid-template-columns:1fr}.facts{margin-top:30px}.facts div{padding:14px 8px}.facts b{font-size:1.5rem}.facts span{font-size:.74rem;display:block;line-height:1.3}main{padding-top:60px}.btn.alt{margin:12px 0 0}}
+:root[data-pal="violet"]{--bg:#f7f2fd;--paper:#fdfbff;--green:#4a2c85;--green2:#6340a8;--ink:#261a3d;--muted:#675c85;--terra:#8f3fd6;--sage:#e8dcfa;--sand:#f3e6fb;--line:rgba(74,44,133,.18);--on-green:#f7f2fd;--hi:#e2c4ff;--btn-text:#fff}
+@media (prefers-color-scheme:dark){:root[data-pal="violet"]:not([data-theme="light"]){--bg:#150e27;--paper:#20163a;--green:#2a1650;--green2:#3d2573;--ink:#f1eafc;--muted:#b9acd6;--terra:#c78bff;--sage:#2b1f4a;--sand:#33224f;--line:rgba(241,234,252,.16);--on-green:#f1eafc;--hi:#e2c4ff;--btn-text:#1a0d2e}}
+.sub{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:1.2rem;color:var(--terra);margin:0 0 14px}
+.sk.one{grid-template-columns:1fr}
+.sk.one div,.sk.one div:nth-child(even){background:var(--sage)}
+
+/* --- touches créatives --- */
+.bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:4px;width:0;background:linear-gradient(90deg,var(--terra),var(--hi));z-index:60;border-radius:0 4px 4px 0}
+header::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:var(--terra);opacity:.9;left:-50px;bottom:90px;animation:fl 7s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+.arch{position:relative}
+.arch::after{content:"✦";position:absolute;right:-14px;top:22px;font-size:2rem;color:var(--hi);animation:spin 9s linear infinite}
+.arch::before{content:"";position:absolute;left:-22px;bottom:30px;width:64px;height:64px;border-radius:50%;background:var(--sage);border:6px solid var(--green2);animation:fl 6s ease-in-out infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stage{display:inline-block;background:rgba(246,239,228,.14);border:1px solid rgba(246,239,228,.35);color:var(--on-green);border-radius:999px;padding:6px 16px;font-size:.85rem;margin:0 0 18px;font-weight:600}
+.stage b{color:var(--hi)}
+h2{position:relative}
+h2::after{content:"";display:block;width:110px;height:10px;margin-top:6px;background:var(--terra);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 10'%3E%3Cpath d='M2 6 Q 14 0 27 5 T 52 5 T 78 5 T 108 4' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 10'%3E%3Cpath d='M2 6 Q 14 0 27 5 T 52 5 T 78 5 T 108 4' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+.sh{align-items:flex-start}
+.sh span{margin-top:8px}
+.sk div{transition:transform .25s,box-shadow .25s}
+.sk div:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 14px 28px rgba(0,0,0,.12)}
+.tg{transition:transform .2s,background .2s,color .2s}
+.tg:hover{background:var(--terra);color:#fff;transform:scale(1.08) rotate(-2deg)}
+.pj{transition:transform .3s,box-shadow .3s}
+.pj:hover{transform:translateY(-8px) rotate(-.8deg);box-shadow:0 18px 36px rgba(0,0,0,.14)}
+.pj .n{transition:opacity .3s,transform .3s}
+.pj:hover .n{opacity:.5;transform:scale(1.12)}
+.col{transition:transform .25s}
+.col:hover{transform:translateY(-5px)}
+.interests span{transition:transform .2s,background .2s,color .2s}
+.interests span:hover{background:var(--terra);color:#fff;transform:translateY(-3px) rotate(-2deg)}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){header::before,.arch::after,.arch::before{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.sk div:hover,.pj:hover,.col:hover{transform:none}}
+@media (max-width:760px){header::before{width:90px;height:90px;bottom:200px}.arch::after,.arch::before{display:none}}
+.type{font-size:1.2rem;font-weight:600;margin:0 0 18px;color:var(--on-green)}
+#tw{color:var(--hi)}
+.caret{display:inline-block;width:2px;height:1.15em;background:var(--hi);margin-left:3px;vertical-align:-.2em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.caret{animation:none}}
+
+/* --- animations successives --- */
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.4) translateY(8px)}70%{transform:scale(1.1)}100%{opacity:1;transform:none}}
+@keyframes arc{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:none}}
+nav{animation:rise .7s both}
+.hero>div:first-child>*{animation:rise .8s both}
+.hero>div:first-child>*:nth-child(1){animation-delay:.15s}
+.hero>div:first-child>*:nth-child(2){animation-delay:.35s}
+.hero>div:first-child>*:nth-child(3){animation-delay:.6s}
+.hero>div:first-child>*:nth-child(4){animation-delay:.8s}
+.hero>div:first-child>*:nth-child(5){animation-delay:1s}
+.hero>div:first-child>*:nth-child(6){animation-delay:1.15s}
+.arch{animation:arc 1s .5s both}
+.facts{animation:rise .9s 1.3s both}
+.js .reveal .tg,.js .interests.reveal span{opacity:0}
+.js .reveal.in .tg,.js .interests.reveal.in span{animation:pop .5s both}
+.js .sh h2::after{width:0;transition:width .9s .35s ease}
+.js .sh.in h2::after{width:110px}
+@media (prefers-reduced-motion:reduce){nav,.hero>div:first-child>*,.arch,.facts{animation:none}.js .reveal .tg,.js .interests.reveal span{opacity:1}.js .reveal.in .tg,.js .interests.reveal.in span{animation:none}.js .sh h2::after{width:110px;transition:none}}
+.sp{position:fixed;pointer-events:none;z-index:70;font-size:15px;line-height:1;animation:sp .9s ease-out forwards}
+@keyframes sp{from{opacity:1;transform:translate(0,0) scale(1) rotate(0)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3) rotate(140deg)}}
+@media (prefers-reduced-motion:reduce){.sp{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap hwrap">
+<nav><b>Chayma Mzoughi</b><div><a href="#apropos">À propos</a><a href="#formation">Formation</a><a href="#competences">Compétences</a><a href="#qualites">Qualités</a><a href="#projets">Projets</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div>
+<p class="eyebrow">Licence en Informatique de Gestion · ESSECT</p>
+<h1>Chayma Mzoughi,<br><i>informatique, web &amp; IA.</i></h1>
+<p class="type">Passionnée par <span id="tw">le développement web</span><span class="caret"></span></p>
+<p class="lead">Étudiante en deuxième année, je conçois des solutions numériques à travers des projets concrets, avec une vraie curiosité pour le développement web et l’intelligence artificielle.</p>
+<a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="#contact">Me contacter</a>
+</div>
+<div class="arch" aria-hidden="true">CM</div>
+</div>
+<div class="facts">
+<div><b>2e</b><span>année de licence</span></div>
+<div><b>4</b><span>projets</span></div>
+</div>
+</div>
+</header>
+
+<main class="wrap">
+<section id="apropos">
+<div class="sh"><span>01</span><h2>À propos</h2></div>
+<p class="about">Je suis étudiante en deuxième année de Licence en Informatique de Gestion à l’École Supérieure des Sciences Économiques et Commerciales de Tunis (ESSECT). Je m’intéresse particulièrement au développement web, à la programmation, à l’intelligence artificielle et aux nouvelles technologies. À travers mes projets académiques, je cherche à développer mes compétences techniques, ma créativité et ma capacité à concevoir des solutions numériques. Créative, curieuse et motivée, j’aime apprendre et résoudre des problèmes, avec pour objectif de valoriser mon profil lors d’un stage d’initiation.</p>
+</section>
+
+<section id="formation">
+<div class="sh"><span>02</span><h2>Formation</h2></div>
+<div class="cols">
+<div class="col"><small>2026 – EN COURS</small><h3>Deuxième année – Licence en Informatique de Gestion</h3><p>ESSECT</p></div>
+<div class="col"><small>2025 – 2026</small><h3>Première année – Licence en Informatique de Gestion</h3><p>ESSECT</p></div>
+<div class="col"><small>2025 · BACCALAURÉAT</small><h3>Sciences de l’Informatique</h3></div>
+</div>
+</section>
+
+<section id="competences">
+<div class="sh"><span>03</span><h2>Compétences</h2></div>
+<div class="sk">
+<div><h4>🌐 Développement web</h4><span class="tg">HTML5</span><span class="tg">CSS3</span><span class="tg">JavaScript</span></div>
+<div><h4>💻 Programmation</h4><span class="tg">C</span><span class="tg">Java</span><span class="tg">Python</span></div>
+<div><h4>🗄️ Bases de données</h4><span class="tg">SQL</span></div>
+<div><h4>🧩 Algorithmique</h4><span class="tg">Algorithmique</span><span class="tg">Résolution de problèmes</span></div>
+<div><h4>🛠️ Outils</h4><span class="tg">Visual Studio Code</span><span class="tg">GitHub</span><span class="tg">Miro</span><span class="tg">Excel</span></div>
+<div><h4>✨ Technologies IA et web</h4><span class="tg">Gemini API</span><span class="tg">LocalStorage</span></div>
+</div>
+</section>
+
+<section id="qualites">
+<div class="sh"><span>04</span><h2>Qualités personnelles</h2></div>
+<div class="sk one"><div><span class="tg">Créativité</span><span class="tg">Curiosité</span><span class="tg">Patience</span><span class="tg">Esprit logique et analytique</span><span class="tg">Capacité à résoudre des problèmes</span><span class="tg">Motivation et volonté d’apprendre</span></div></div>
+</section>
+
+<section id="projets">
+<div class="sh"><span>05</span><h2>Projets</h2></div>
+<div class="pjs">
+<div class="pj"><span class="n">01</span><div class="t">Projet académique · avec Rim Lassoued</div><h3>InfoBot – Assistant en informatique</h3>
+<p>Application web avec un assistant intelligent qui répond aux questions liées à l’informatique et à la programmation.</p>
+<p><b>Fonctionnalités :</b> API Gemini, FAQ sauvegardée, affichage progressif des réponses, mode clair et sombre.</p>
+<p><b>Technologies :</b> HTML5, CSS3, JavaScript, Gemini API, LocalStorage.</p>
+<p><a href="https://github.com/chmz24442-cmd/InfoBot-Assistant-en-informatique" target="_blank" rel="noopener">Voir sur GitHub →</a></p></div>
+<div class="pj"><span class="n">02</span><div class="t">Projet académique · en binôme</div><h3>Gestion-Tâches-C</h3>
+<p>Projet en langage C : structures, pointeurs, listes chaînées dynamiques, allocation dynamique, opérations de recherche et de tri.</p>
+<p><a href="https://github.com/chmz24442-cmd/Gestion-Taches-C" target="_blank" rel="noopener">Voir sur GitHub →</a></p></div>
+<div class="pj"><span class="n">03</span><div class="t">Projet académique</div><h3>InfoClub – Site web <span class="soon">en cours</span></h3>
+<p>Conception d’une page web dédiée à un club informatique, dans le cadre de ma formation à l’ESSECT. Projet en cours de réalisation.</p>
+<p><b>Réalisé avec :</b> HTML et CSS pour structurer et mettre en forme la page ; JavaScript pour les fonctionnalités interactives ; création et gestion d’un formulaire avec validation des informations.</p></div>
+<div class="pj"><span class="n">04</span><div class="t">Marketing digital · projet conceptuel</div><h3>KIRDO – Location d’équipements pour la maison</h3>
+<p>Plateforme où les particuliers proposent et louent des équipements de nettoyage, de bricolage et de jardinage. L’IA analyse les besoins et propose des équipements adaptés au budget et à la localisation.</p>
+<p><b>Approche IA envisagée :</b> Agent IA.</p></div>
+</div>
+</section>
+
+<section>
+<div class="sh"><span>06</span><h2>Centres d’intérêt</h2></div>
+<div class="interests"><span>Dessin et créativité</span><span>Design graphique</span><span>Création de sites web</span><span>Développement de projets personnels</span><span>Programmation</span><span>Intelligence artificielle</span><span>Nouvelles technologies</span><span>Apprentissage continu</span></div>
+</section>
+</main>
+
+<footer id="contact">
+<div class="wrap">
+<div class="sh"><span style="color:var(--hi)">07</span><h2>Contact</h2></div>
+<div class="ct">
+<a href="https://www.linkedin.com/in/chayma-mzoughi-372ab7450/" target="_blank" rel="noopener"><small>LinkedIn</small><b>https://www.linkedin.com/in/chayma-mzoughi-372ab7450/</b></a>
+<a href="https://github.com/chmz24442-cmd" target="_blank" rel="noopener"><small>GitHub</small><b>https://github.com/chmz24442-cmd</b></a>
+<a href="mailto:chmz24442@gmail.com"><small>Email</small><b>chmz24442@gmail.com</b></a>
+<a href="tel:+21626824735"><small>Téléphone</small><b>26 824 735</b></a>
+<div><small>Adresse</small><b>Fejja, Mornaguia, Manouba</b></div>
+</div>
+<p class="copy">Portfolio personnel – Parcours académique, compétences et projets numériques.</p>
+</div>
+</footer>
+<div class="bar" id="bar"></div>
+<script>
+(function(){
+var d=document.documentElement;d.classList.add('js');
+var els=document.querySelectorAll('.col,.sk>div,.pj,.about,.interests,.ct>*,.sh');
+els.forEach(function(e,i){e.classList.add('reveal');e.style.transitionDelay=((i%4)*90)+'ms'});
+els.forEach(function(e){e.querySelectorAll('.tg,span').forEach(function(t,k){if(t.classList.contains('tg')||e.classList.contains('interests'))t.style.animationDelay=(250+k*90)+'ms'})});
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});
+}else{els.forEach(function(e){e.classList.add('in')})}
+document.querySelectorAll('.facts b').forEach(function(b){var n=parseInt(b.textContent,10);if(isNaN(n)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;b.textContent='0';var k=0;setTimeout(function(){var iv=setInterval(function(){k++;b.textContent=k;if(k>=n)clearInterval(iv)},260)},1700)});
+var bar=document.getElementById('bar');
+function pr(){var h=d.scrollHeight-d.clientHeight;bar.style.width=(h>0?(d.scrollTop/h*100):0)+'%'}
+addEventListener('scroll',pr,{passive:true});pr();
+})();
+</script>
+<script>
+(function(){
+var el=document.getElementById('tw');if(!el)return;
+var w=['le développement web','l’intelligence artificielle','le design graphique','la création de sites web','les nouvelles technologies'];
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var i=0,j=w[0].length,del=true;
+function t(){
+var x=w[i];
+if(del){j--;el.textContent=x.slice(0,j);if(j<=0){del=false;i=(i+1)%w.length;setTimeout(t,350);return}setTimeout(t,35)}
+else{var y=w[i];j++;el.textContent=y.slice(0,j);if(j>=y.length){del=true;setTimeout(t,1800);return}setTimeout(t,70)}
+}
+setTimeout(t,1800);
+})();
+</script>
+<script>
+(function(){
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var cols=['var(--terra)','var(--hi)','var(--green2)'],last=0;
+function sp(x,y,spread){
+var e=document.createElement('span');e.className='sp';e.textContent='✦';
+e.style.left=x+'px';e.style.top=y+'px';e.style.color=cols[Math.floor(Math.random()*cols.length)];
+e.style.fontSize=(10+Math.random()*12)+'px';
+e.style.setProperty('--dx',((Math.random()-.5)*spread)+'px');
+e.style.setProperty('--dy',((Math.random()-.5)*spread+20)+'px');
+document.body.appendChild(e);setTimeout(function(){e.remove()},950);
+}
+addEventListener('pointermove',function(ev){
+if(ev.pointerType!=='mouse')return;
+var n=Date.now();if(n-last<45)return;last=n;sp(ev.clientX,ev.clientY,50);
+},{passive:true});
+addEventListener('pointerdown',function(ev){for(var i=0;i<10;i++)sp(ev.clientX,ev.clientY,150)},{passive:true});
+})();
+</script>
+</body>
+</html>
